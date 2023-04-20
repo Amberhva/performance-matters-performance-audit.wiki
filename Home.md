@@ -26,7 +26,7 @@ Hieronder zijn de `Opportunities` en `Diagnostics` wat Body & Fit eigenlijk zou 
 
 ![image](https://user-images.githubusercontent.com/112861033/233447804-a88d212c-f83d-4691-a23a-a4cdeadd548d.png)
 
-5. De `Speed Index **(SI)**` heeft een gemiddelde score gekregen. Wilt Body & Fit de score naar groen brengen? Dan moeten ze een snelheid tussen de 0 en 3.4 seconden hebben. Hoe je de snelheid kan verbeteren is eigenlijk door `Diagnostic Audits` te doen. Het aanpakken van eventuele problemen die door deze `Diagnostic Audits` worden ontdekt, zou een bijzonder grote impact moeten hebben:
+5. De `Speed Index (SI)` heeft een gemiddelde score gekregen. Wilt Body & Fit de score naar groen brengen? Dan moeten ze een snelheid tussen de 0 en 3.4 seconden hebben. Hoe je de snelheid kan verbeteren is eigenlijk door `Diagnostic Audits` te doen. Het aanpakken van eventuele problemen die door deze `Diagnostic Audits` worden ontdekt, zou een bijzonder grote impact moeten hebben:
 * [Minimize main thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)
 * [Reduce JavaScript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/)
 * [Ensure text remains visible during webfont load](https://developer.chrome.com/docs/lighthouse/performance/font-display/)
