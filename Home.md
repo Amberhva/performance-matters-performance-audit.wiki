@@ -1,6 +1,9 @@
 # ⚡ PageSpeed Insights - Body & Fit
 Bij deze deeltaak heb ik ervoor gekozen om de website van Body & Fit te gaan testen. Deze website gebruik ik persoonlijk best vaak en ik was nieuwsgierig wat de uitkomst is van de website. Ik heb de performance getest van de mobiele versie omdat dit het meest gebruikte apparaat is waar mensen shoppen. Persoonlijk gebruik ik de website ook altijd op de mobiel.
 
+## 📏 Metrics en de betekenissen
+* Total Blocking Time (TBT) - TBT meet de totale tijd dat je webpagina is geblokkeerd, waardoor je als gebruiker geen interactie hebt met de pagina.
+
 ## 📱 Mobiel
 Body & Fit doet het qua performance erg slecht. Er kwam een score uit van 38. Body & Fit heeft dus heel wat te doen qua performance om de website te verbeteren. De TBT en LCP zijn rood en hebben dus het meeste aandacht nodig. De andere metrics zijn gemiddeld.
 
