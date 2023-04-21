@@ -6,7 +6,7 @@ Bij deze deeltaak heb ik ervoor gekozen om de website van Body & Fit te gaan tes
 * **The First Contentful Paint (FCP)** - FCP meet de tijd vanaf het moment dat de pagina begint te laden tot het moment waarop een deel van de inhoud van de pagina op het scherm wordt weergegeven.
 * **Total Blocking Time (TBT)** - TBT meet de totale tijd dat je webpagina is geblokkeerd, waardoor je als gebruiker geen interactie hebt met de pagina.
 * **Cumulative Layout Shift (CLS)** - CLS meet voor hoeveel een webpagina onverwacht verschuift.
-* Speed Index (SI) - SI is een prestatiestatistiek voor het laden van pagina's die meet hoe snel de inhoud van een pagina zichtbaar wordt.
+* **Speed Index (SI)** - SI is een prestatiestatistiek voor het laden van pagina's die meet hoe snel de inhoud van een pagina zichtbaar wordt.
 
 ## 📱 Mobiel
 Body & Fit doet het qua performance erg slecht. Er kwam een score uit van 38. Body & Fit heeft dus heel wat te doen qua performance om de website te verbeteren. De TBT en LCP zijn rood en hebben dus het meeste aandacht nodig. De andere metrics zijn gemiddeld.
